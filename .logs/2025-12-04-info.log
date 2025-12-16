@@ -1,0 +1,95 @@
+{"timestamp":"2025-12-04T21:46:11.025Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:46:12.035Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:46:12.037Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:46:12.043Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:47:48.381Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:47:48.735Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:47:48.736Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:47:48.740Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:49:35.245Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:49:35.632Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:49:35.634Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:49:35.640Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:52:26.829Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:52:38.497Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:52:38.821Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:52:38.822Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:52:38.828Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:52:54.462Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:52:54.885Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:52:54.886Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:52:54.892Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:54:13.591Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:54:13.921Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:54:13.922Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:54:50.723Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:54:51.062Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:54:51.063Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:55:19.286Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:55:19.717Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:55:19.718Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:55:19.724Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:55:43.448Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:58:58.180Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:58:58.759Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:58:58.760Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:58:58.768Z","level":"info","message":"TestMatrix API listening on port 3000"}
+{"timestamp":"2025-12-04T21:59:22.829Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T21:59:23.152Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:59:23.153Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T21:59:23.158Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:00:09.391Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:00:09.857Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:00:09.860Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:00:09.867Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:00:29.159Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:00:53.698Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:00:54.064Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:00:54.065Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:00:54.070Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:10:45.158Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:10:45.517Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:10:45.517Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:10:45.522Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:11:09.560Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:11:10.165Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:11:10.166Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:11:10.172Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:12:14.191Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:12:14.760Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:12:14.765Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:12:14.774Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:13:33.887Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:13:34.555Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:13:34.559Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:13:34.566Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:14:16.736Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:14:17.050Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:14:17.054Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:14:17.063Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:14:25.443Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:14:26.060Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:14:26.067Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:14:26.072Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:15:49.335Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:15:49.846Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:15:49.848Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:15:49.855Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:16:55.815Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:16:56.325Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:16:56.326Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:16:56.330Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T22:17:40.722Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T22:17:41.306Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:17:41.307Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T22:17:41.311Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T23:48:08.467Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T23:48:09.163Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T23:48:09.234Z","level":"info","message":"Database models initialized"}
+{"timestamp":"2025-12-04T23:48:09.247Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T23:48:09.268Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-04T23:49:58.282Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-04T23:49:58.545Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T23:49:58.572Z","level":"info","message":"Database models initialized"}
+{"timestamp":"2025-12-04T23:49:58.572Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-04T23:49:58.576Z","level":"info","message":"TestMatrix API listening on port 3022"}

@@ -1,0 +1,53 @@
+{"timestamp":"2025-12-05T00:40:42.062Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T00:41:06.947Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T00:57:00.457Z","level":"error","message":"Email already in use","details":{"code":409}}
+{"timestamp":"2025-12-05T00:57:12.676Z","level":"error","message":"Email already in use","details":{"code":409}}
+{"timestamp":"2025-12-05T01:10:20.214Z","level":"error","message":"Email already in use","details":{"code":409}}
+{"timestamp":"2025-12-05T01:10:26.620Z","level":"error","message":"Email already in use","details":{"code":409}}
+{"timestamp":"2025-12-05T01:10:40.471Z","level":"error","message":"Email already in use","details":{"code":409}}
+{"timestamp":"2025-12-05T06:21:21.801Z","level":"error","message":"Migration 0002-create-tests failed","details":{"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_FK_CANNOT_OPEN_PARENT","errno":1824,"sqlState":"HY000","sqlMessage":"Failed to open the referenced table 'organizations'","sql":"CREATE TABLE IF NOT EXISTS `tests` (`id` CHAR(36) BINARY NOT NULL , `organization_id` CHAR(36) BINARY NOT NULL, `creator_id` CHAR(36) BINARY NOT NULL, `title` VARCHAR(255) NOT NULL, `description` TEXT, `settings` JSON NOT NULL, `status` ENUM('DRAFT', 'PUBLISHED', 'ARCHIVED') NOT NULL DEFAULT 'DRAFT', `created_at` DATETIME NOT NULL, `updated_at` DATETIME NOT NULL, PRIMARY KEY (`id`), FOREIGN KEY (`organization_id`) REFERENCES `organizations` (`id`), FOREIGN KEY (`creator_id`) REFERENCES `users` (`id`)) ENGINE=InnoDB;"},"original":{"code":"ER_FK_CANNOT_OPEN_PARENT","errno":1824,"sqlState":"HY000","sqlMessage":"Failed to open the referenced table 'organizations'","sql":"CREATE TABLE IF NOT EXISTS `tests` (`id` CHAR(36) BINARY NOT NULL , `organization_id` CHAR(36) BINARY NOT NULL, `creator_id` CHAR(36) BINARY NOT NULL, `title` VARCHAR(255) NOT NULL, `description` TEXT, `settings` JSON NOT NULL, `status` ENUM('DRAFT', 'PUBLISHED', 'ARCHIVED') NOT NULL DEFAULT 'DRAFT', `created_at` DATETIME NOT NULL, `updated_at` DATETIME NOT NULL, PRIMARY KEY (`id`), FOREIGN KEY (`organization_id`) REFERENCES `organizations` (`id`), FOREIGN KEY (`creator_id`) REFERENCES `users` (`id`)) ENGINE=InnoDB;"},"sql":"CREATE TABLE IF NOT EXISTS `tests` (`id` CHAR(36) BINARY NOT NULL , `organization_id` CHAR(36) BINARY NOT NULL, `creator_id` CHAR(36) BINARY NOT NULL, `title` VARCHAR(255) NOT NULL, `description` TEXT, `settings` JSON NOT NULL, `status` ENUM('DRAFT', 'PUBLISHED', 'ARCHIVED') NOT NULL DEFAULT 'DRAFT', `created_at` DATETIME NOT NULL, `updated_at` DATETIME NOT NULL, PRIMARY KEY (`id`), FOREIGN KEY (`organization_id`) REFERENCES `organizations` (`id`), FOREIGN KEY (`creator_id`) REFERENCES `users` (`id`)) ENGINE=InnoDB;","parameters":{}}}}
+{"timestamp":"2025-12-05T12:41:17.999Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T12:58:24.689Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T13:02:32.400Z","level":"error","message":"Authorization token is missing","details":{"code":401}}
+{"timestamp":"2025-12-05T13:05:52.531Z","level":"error","message":"Authorization token is missing","details":{"code":401}}
+{"timestamp":"2025-12-05T13:53:07.715Z","level":"error","message":"Authorization token is missing","details":{"code":401}}
+{"timestamp":"2025-12-05T18:04:28.531Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T18:04:28.541Z","level":"error","message":"Refresh token not provided","details":{"code":422}}
+{"timestamp":"2025-12-05T18:04:37.686Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T18:04:37.693Z","level":"error","message":"Refresh token not provided","details":{"code":422}}
+{"timestamp":"2025-12-05T18:05:36.035Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T18:05:36.075Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T18:07:51.923Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T18:07:51.927Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T18:32:05.589Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T18:32:05.596Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:12:42.711Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:12:42.724Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:18:47.612Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:18:47.633Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:19:53.783Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:19:53.787Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:35:05.203Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:35:05.209Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T19:38:08.135Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:38:08.286Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:38:11.720Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:38:11.880Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:59:55.585Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:59:55.762Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:59:57.126Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T19:59:57.276Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:24.870Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:25.033Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:26.365Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:26.523Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:27.674Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:27.819Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:28.815Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:29:28.961Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:32:59.693Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:32:59.776Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:33:01.782Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:33:01.816Z","level":"error","message":"Invalid credentials","details":{"code":401}}
+{"timestamp":"2025-12-05T20:33:24.587Z","level":"error","message":"Invalid or expired token","details":{"code":401}}
+{"timestamp":"2025-12-05T20:33:24.625Z","level":"error","message":"Invalid or expired token","details":{"code":401}}

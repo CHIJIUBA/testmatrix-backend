@@ -1,0 +1,284 @@
+{
+  "info": {
+    "name": "TestMatrix Auth API",
+    "description": "Collection for testing TestMatrix Authentication endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "test_base_url",
+      "value": "http://localhost:3022",
+      "type": "string"
+    },
+    {
+      "key": "test_access_token",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "test_refresh_token",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"recruiter@testmatrix.local\",\n  \"password\": \"Recruiter@123\",\n  \"role\": \"RECRUITER\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/register",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "register"]
+            },
+            "description": "Register a new user. Role can be ADMIN, RECRUITER, PROCTOR, or CANDIDATE."
+          },
+          "response": []
+        },
+        {
+          "name": "Register - Admin",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin2@testmatrix.local\",\n  \"password\": \"AdminSecure@123\",\n  \"role\": \"ADMIN\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/register",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "register"]
+            },
+            "description": "Register an admin user."
+          },
+          "response": []
+        },
+        {
+          "name": "Register - Proctor",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"proctor@testmatrix.local\",\n  \"password\": \"Proctor@123\",\n  \"role\": \"PROCTOR\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/register",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "register"]
+            },
+            "description": "Register a proctor user."
+          },
+          "response": []
+        },
+        {
+          "name": "Register - Candidate",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"candidate@testmatrix.local\",\n  \"password\": \"Candidate@123\",\n  \"role\": \"CANDIDATE\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/register",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "register"]
+            },
+            "description": "Register a candidate user."
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.tokens) {",
+                  "        pm.collectionVariables.set('test_access_token', jsonData.data.tokens.accessToken);",
+                  "        pm.collectionVariables.set('test_refresh_token', jsonData.data.tokens.refreshToken);",
+                  "        console.log('Tokens saved to collection variables');",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"chijiubaonyedikachukwu@gmail.com\",\n  \"password\": \"Admin@123\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/login",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "login"]
+            },
+            "description": "Login with email and password. Returns accessToken and sets refreshToken cookie."
+          },
+          "response": []
+        },
+        {
+          "name": "Login - Recruiter",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.tokens) {",
+                  "        pm.collectionVariables.set('test_access_token', jsonData.data.tokens.accessToken);",
+                  "        pm.collectionVariables.set('test_refresh_token', jsonData.data.tokens.refreshToken);",
+                  "        console.log('Tokens saved to collection variables');",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"recruiter@testmatrix.local\",\n  \"password\": \"Recruiter@123\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/login",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "login"]
+            },
+            "description": "Login as recruiter."
+          },
+          "response": []
+        },
+        {
+          "name": "Refresh Token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/refresh",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "refresh"]
+            },
+            "description": "Refresh access token using the refresh token from cookie. Make sure to include cookies in request (automatic in Postman)."
+          },
+          "response": []
+        },
+        {
+          "name": "Refresh Token (Body)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{test_refresh_token}}\"\n}"
+            },
+            "url": {
+              "raw": "{{test_base_url}}/api/v1/auth/refresh",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "v1", "auth", "refresh"]
+            },
+            "description": "Alternative: Pass refresh token in request body instead of cookie."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Health Check",
+      "item": [
+        {
+          "name": "API Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{test_base_url}}/api/health",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", "health"]
+            },
+            "description": "Check API health status."
+          },
+          "response": []
+        },
+        {
+          "name": "API Welcome",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{test_base_url}}/api/",
+              "host": ["{{test_base_url}}"],
+              "path": ["api", ""]
+            },
+            "description": "Get API welcome message."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

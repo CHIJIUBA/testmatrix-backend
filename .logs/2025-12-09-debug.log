@@ -1,0 +1,4 @@
+{"timestamp":"2025-12-09T07:53:17.190Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-09T07:55:08.144Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-09T09:10:19.219Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-09T09:37:10.305Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
