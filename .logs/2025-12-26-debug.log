@@ -16,3 +16,75 @@
 {"timestamp":"2025-12-26T06:43:34.362Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
 {"timestamp":"2025-12-26T06:43:35.714Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
 {"timestamp":"2025-12-26T06:43:36.100Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T06:44:04.770Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T06:44:04.772Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T06:44:04.772Z","level":"debug","message":"Mail To: emmanuel.udoka@snapnetsolutions.com"}
+{"timestamp":"2025-12-26T06:44:04.773Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T06:44:04.774Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-26T06:44:07.034Z","level":"debug","message":"Email <5cd8f016-280d-2097-61c8-d8031f0c3da0@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU4ut0.zpT4HiIpPAAAABmhWvSNOt-CDyvvfXKtI41o]"}
+{"timestamp":"2025-12-26T07:35:42.450Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T07:35:42.480Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T07:35:43.981Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T07:35:44.377Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T07:36:01.182Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T07:36:01.229Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T07:36:02.555Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T07:36:02.958Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T07:36:16.876Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T07:36:16.913Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T07:36:18.468Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T07:36:18.868Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T07:36:23.761Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T07:36:23.763Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T07:36:23.764Z","level":"debug","message":"Mail To: chijiuba.ebenezer@snapnetsolutions.com"}
+{"timestamp":"2025-12-26T07:36:23.765Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T07:36:23.766Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-26T07:36:27.067Z","level":"debug","message":"Email <56c450d3-532f-d5d8-c70c-ae43248a3859@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU46-4GyTc4D-V48AAAAB6-w-SV.WQZGPp.2Uf08Dkg]"}
+{"timestamp":"2025-12-26T11:02:44.448Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T11:02:44.551Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T11:02:46.601Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T11:02:47.064Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T11:03:00.063Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:03:00.072Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:03:00.082Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:03:00.087Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:03:00.092Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:03:00.095Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:03:03.399Z","level":"debug","message":"Email <4157b0b9-beaf-959d-195a-3a15651728c2@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5raIGyTc4D-XLaAAAACJnp7evPWYbxUKQ-vkJXlbs]"}
+{"timestamp":"2025-12-26T11:03:03.404Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:04:00.049Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:04:00.055Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:04:00.069Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:04:00.090Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:04:00.111Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:04:00.117Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:04:01.006Z","level":"debug","message":"Email <a4069c6b-177c-7570-1bdd-2da3ebc77464@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5roYGyTc4D-XLsAAAACXGNBGIVtOMlBe1BSoi7E-M]"}
+{"timestamp":"2025-12-26T11:04:01.009Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:05:00.085Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:05:00.101Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:05:00.149Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:05:00.156Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:05:00.160Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:05:00.163Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:05:01.183Z","level":"debug","message":"Email <b8b0006c-6720-01f0-0e67-2e9f8b9e2e66@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5r3oGyTc4D-XMKAAAACsv54D8jsAKY2PCRfWHCc04]"}
+{"timestamp":"2025-12-26T11:05:01.274Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:06:00.042Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:06:00.052Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:06:00.054Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:06:00.057Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:06:00.060Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:06:00.063Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:06:00.430Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T11:10:56.228Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T11:10:56.271Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T11:10:58.192Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T11:10:58.651Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T11:11:00.044Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:11:00.048Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:11:00.051Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:11:00.054Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:11:00.058Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:11:00.060Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:11:02.820Z","level":"debug","message":"Email <8f9d4d73-7dda-f148-13c0-66482fd0b9e8@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5tR6PtGIlB.UIOAAAAC5VlU7dg5PKOugjpFRwubJo]"}
+{"timestamp":"2025-12-26T11:11:02.822Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:11:17.087Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}

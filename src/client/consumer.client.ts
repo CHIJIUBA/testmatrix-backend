@@ -1,11 +1,10 @@
 import amqp from 'amqplib';
-import serverConfig from '../config/server.config';
 import mailService from '../services/mail.service';
 import logger from '../logger';
 import alertService from '../services/alert.service';
 import smsService from '../services/sms.service';
 import { SmsProvider } from '../interfaces/sms.interface';
-import { QueueType } from '../interfaces/rabbitmq.interface';
+import { QueueType } from '../interfaces/consumer.interfaces';
 
 class RabbitmqClient {
   private static instance: RabbitmqClient;

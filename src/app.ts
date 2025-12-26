@@ -6,7 +6,7 @@ import morgan from 'morgan';
 import cookieParser from 'cookie-parser';
 import compression from 'compression';
 import rabbitmqClient from './client/rabbitmq.client';
-
+import cronjobService from './services/cronjob.service';
 import { errorHandler } from './middleware/error-handler';
 import { serverConfig } from './config';
 import routes from './routes';
@@ -24,7 +24,7 @@ class Server {
     this.app = express();
     this.port = serverConfig.server.port;
     this.corsOptions = this.buildCorsOptions();
-
+    this.jobs();
     this.configureMiddlewares();
     this.configureRoutes();
     this.configureErrorHandling();
@@ -37,6 +37,11 @@ class Server {
       methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
       allowedHeaders: ['Content-Type', 'Authorization'],
     };
+  }
+
+  //handle cron jobs
+  private async jobs(): Promise<void> {
+    cronjobService.handlePasswordResetEmailTest();
   }
 
   private configureMiddlewares(): void {

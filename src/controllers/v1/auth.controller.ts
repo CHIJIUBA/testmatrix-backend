@@ -68,13 +68,13 @@ class AuthController extends BaseController {
 
     // Send password reset email
     await mailService.sendMail({
-      to: 'emmanuel.udoka@snapnetsolutions.com',
+      to: 'chijiuba.ebenezer@snapnetsolutions.com',
       subject: 'Password Reset Request',
       templateName: 'passwordReset',
       replacements: {
         resetLink: `https://testmatrix.com/reset-password?token=${resetToken}`,
-        userName: 'Emmanuel Udoka',
-        expiryTime: '1 hour',
+        userName: 'Chijiuba Ebenezer',
+        expiryTime: '24 hours',
       },
     });
 
