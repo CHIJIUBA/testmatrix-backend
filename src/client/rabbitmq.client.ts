@@ -153,6 +153,13 @@ class RabbitmqClient {
     );
   }
 
+  /**
+   * Publishes a message to a RabbitMQ queue.
+   * Creates the queue if it doesn't exist and sends the data as a persistent message.
+   * @param queue - The queue name to publish to
+   * @param data - The data object to send (will be serialized to JSON)
+   * @returns true if published successfully, false if channel is closed or an error occurs
+   */
   public async publishToQueue(queue: QueueType, data: object) {
     if (!this.channel) {
       logger.warn('[RabbitMQ] Channel is closed. Attempting to reconnect...');
