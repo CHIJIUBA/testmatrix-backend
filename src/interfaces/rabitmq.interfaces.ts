@@ -8,6 +8,7 @@ export enum QueueType {
   //   LOAN_GUARANTOR = 'loan-guarantor',
   MESSAGES = 'messages',
   JOB_REQUEST = 'job_request',
+  TestQueue = 'test_queue',
   SHARE_INVOICE_VIA_EMAIL = 'share-invoice-via-email',
   //   AUTO_SWITCH_TO_LIVE_MODE = 'auto-switch-to-live-mode',
   //   AUTO_SWITCH_TO_LIVE_MODE_NOTIFICATION = 'auto-switch-to-live-mode-notification',

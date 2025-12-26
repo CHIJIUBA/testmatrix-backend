@@ -43,6 +43,7 @@ class Server {
   //handle cron jobs
   private async jobs(): Promise<void> {
     // cronjobService.handlePasswordResetEmailTest();
+    cronjobService.rabbitMQPublisherTest();
   }
 
   private configureMiddlewares(): void {

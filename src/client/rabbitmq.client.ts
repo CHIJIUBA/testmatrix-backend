@@ -1,6 +1,6 @@
 import amqp from 'amqplib';
 import logger from '../logger';
-import { QueueType, QueueTypeWithHandler } from '../interfaces/raabitmq.interfaces';
+import { QueueType, QueueTypeWithHandler } from '../interfaces/rabitmq.interfaces';
 
 class RabbitmqClient {
   private static instance: RabbitmqClient;
@@ -15,6 +15,7 @@ class RabbitmqClient {
 
   private queueHandlers: Record<QueueTypeWithHandler, (data: any) => Promise<void>> = {
     [QueueType.SHARE_INVOICE_VIA_EMAIL]: this.handleShareInvoiceViaEmail,
+    [QueueType.TestQueue]: this.handleTestQueueMessage,
   };
 
   public static getInstance(): RabbitmqClient {
@@ -215,6 +216,10 @@ class RabbitmqClient {
   private async handleShareInvoiceViaEmail(data: any) {
     // await billingService.processShareViaEmail(data.billingId, data.employeeIds, data.companyId);
     // I want to send a mail here and see how it works
+  }
+
+  private async handleTestQueueMessage(data: any) {
+    logger.info(`[RabbitMQ] TestQueue received message: ${JSON.stringify(data)}`);
   }
 
   private setupGracefulShutdown() {

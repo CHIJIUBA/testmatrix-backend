@@ -1,6 +1,8 @@
 import cron from 'node-cron';
 import mailService from './mail.service';
 import logger from '../logger';
+import rabbitmqClient from '../client/rabbitmq.client';
+import { QueueType } from '../interfaces/rabitmq.interfaces';
 
 class CronJobService {
   private timezone: string;
@@ -39,6 +41,29 @@ class CronJobService {
           logger.debug("Completed 'Password Reset Email Test' cron job - Email sent successfully!");
         } catch (error) {
           logger.error('Failed to send password reset email in cron job:', { error });
+        }
+      },
+      {
+        timezone: this.timezone,
+      },
+    );
+  }
+
+  public rabbitMQPublisherTest() {
+    cron.schedule(
+      '* * * * *',
+      async () => {
+        logger.debug("Starting 'RabbitMQ Publisher Test' cron job...");
+        try {
+          await rabbitmqClient.publishToQueue(QueueType.TestQueue, {
+            message: 'This is a test message from cron job',
+            timestamp: new Date().toISOString(),
+          });
+          logger.debug(
+            "Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!",
+          );
+        } catch (error) {
+          logger.error('Failed to publish message in cron job:', { error });
         }
       },
       {
