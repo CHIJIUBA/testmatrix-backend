@@ -1,0 +1,253 @@
+import amqp from 'amqplib';
+import logger from '../logger';
+import { QueueType, QueueTypeWithHandler } from '../interfaces/raabitmq.interfaces';
+
+class RabbitmqClient {
+  private static instance: RabbitmqClient;
+
+  private connection: amqp.ChannelModel | null = null;
+
+  private channel: amqp.Channel | null = null;
+
+  private readonly connectionRetryInterval = 1000;
+
+  private readonly maxConnectionRetryInterval = 30000;
+
+  private readonly prefetchCount = 5;
+
+  private readonly messageRetryDelay = 10000;
+
+  private connecting = false;
+
+  private maxRetries = 5;
+
+  private queueHandlers: Record<QueueTypeWithHandler, (data: any) => Promise<void>> = {
+    [QueueType.SHARE_INVOICE_VIA_EMAIL]: this.handleShareInvoiceViaEmail,
+  };
+
+  public static getInstance(): RabbitmqClient {
+    if (!RabbitmqClient.instance) {
+      RabbitmqClient.instance = new RabbitmqClient();
+    }
+    return RabbitmqClient.instance;
+  }
+
+  public async init() {
+    await this.connectWithRetry();
+    this.setupGracefulShutdown();
+  }
+
+  private async connectWithRetry() {
+    if (this.connecting) return;
+    this.connecting = true;
+
+    let backoff = this.connectionRetryInterval;
+
+    while (!this.connection) {
+      try {
+        logger.debug('[RabbitMQ] Attempting connection...');
+
+        this.connection = await amqp.connect(process.env.RABBITMQ_URL || '');
+
+        this.connection.on('error', (err) => {
+          logger.error('[RabbitMQ] Connection error:', err);
+        });
+
+        this.connection.on('close', async () => {
+          logger.info('[RabbitMQ] Connection closed, reconnecting...');
+          await this.close();
+          this.reconnect();
+        });
+
+        this.channel = await this.connection.createChannel();
+        this.channel.on('error', (err) => {
+          logger.error('[RabbitMQ] Channel error:', err);
+        });
+
+        this.channel.on('close', async () => {
+          logger.info('[RabbitMQ] Channel closed, reconnecting...');
+          await this.close();
+          this.reconnect();
+        });
+
+        // Set prefetch limit
+        await this.channel.prefetch(this.prefetchCount);
+        logger.debug(`Connected to RabbitMQ (prefetch: ${this.prefetchCount})`);
+
+        // Register consumers immediately after connection
+        await this.registerQueueHandlers();
+
+        this.connecting = false;
+        return;
+      } catch (error) {
+        await this.close();
+        logger.debug(`[RabbitMQ] Failed to connect: ${error}, retrying in ${backoff / 1000}s...`);
+
+        await this.delay(backoff);
+        backoff = Math.min(backoff * 2, this.maxConnectionRetryInterval);
+      }
+    }
+  }
+
+  private async reconnect() {
+    this.connecting = false;
+
+    await this.close();
+    await this.connectWithRetry();
+  }
+
+  private delay(ms: number): Promise<void> {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+
+  private async registerQueueHandlers() {
+    for (const queueKey of Object.keys(this.queueHandlers) as QueueTypeWithHandler[]) {
+      const handler = this.queueHandlers[queueKey].bind(this);
+      await this.setupQueueWithRetry(queueKey);
+      await this.handleQueueMessages(queueKey, handler);
+    }
+  }
+
+  private async setupQueueWithRetry(queue: string) {
+    const retryQueue = `${queue}_retry`;
+    const deadletterQueue = `${queue}_deadletter`;
+
+    // Main queue
+    await this.channel?.assertQueue(queue, {
+      durable: true,
+    });
+
+    // Retry queue (sends back to main after TTL)
+    await this.channel?.assertQueue(retryQueue, {
+      durable: true,
+      arguments: {
+        'x-dead-letter-exchange': '',
+        'x-dead-letter-routing-key': queue,
+        'x-message-ttl': this.messageRetryDelay,
+      },
+    });
+
+    // Dead Letter Queue: Final failed message resting place
+    await this.channel?.assertQueue(deadletterQueue, {
+      durable: true,
+    });
+  }
+
+  private async handleQueueMessages(queue: string, handler: (data: any) => Promise<void>) {
+    logger.debug(`[RabbitMQ] Starting consumer for queue: ${queue}`);
+
+    this.channel?.consume(
+      queue,
+      async (msg) => {
+        if (!msg) {
+          logger.debug(`[RabbitMQ] Null message received on ${queue} (consumer cancelled?)`);
+          return;
+        }
+
+        try {
+          logger.debug(`[RabbitMQ] Processing message from queue: ${queue}`);
+          const data = JSON.parse(msg.content.toString());
+
+          await handler(data);
+
+          this.channel?.ack(msg);
+          logger.debug(`[RabbitMQ] Acked message from ${queue}`);
+        } catch (error) {
+          await this.handleMessageFailure(queue, msg, error);
+        }
+      },
+      { noAck: false },
+    );
+  }
+
+  public async publishToQueue(queue: QueueType, data: object) {
+    if (!this.channel) {
+      logger.warn('[RabbitMQ] Channel is closed. Attempting to reconnect...');
+      this.connectWithRetry();
+      return false;
+    }
+
+    try {
+      await this.channel?.assertQueue(queue, { durable: true });
+      this.channel?.sendToQueue(queue, Buffer.from(JSON.stringify(data)), {
+        persistent: true,
+      });
+
+      logger.debug(`[RabbitMQ] Job published to queue: ${queue}`);
+
+      return true;
+    } catch (error) {
+      logger.debug('Failed to send message:');
+      return false;
+    }
+  }
+
+  private async handleMessageFailure(queue: string, msg: amqp.Message, failureError: any) {
+    try {
+      const retryCount = msg.properties.headers?.['x-retry-count'] || 0;
+
+      if (retryCount < this.maxRetries) {
+        logger.debug(
+          `[RabbitMQ] Error handling message from ${queue}: ${
+            failureError?.message || failureError
+          }`,
+        );
+
+        const retryQueue = `${queue}_retry`;
+        this.channel?.sendToQueue(retryQueue, msg.content, {
+          persistent: true,
+          headers: {
+            'x-retry-count': retryCount + 1,
+          },
+        });
+
+        logger.debug(
+          `[RabbitMQ] Sent message to retry queue: ${retryQueue}, Attempt: ${retryCount}`,
+        );
+      } else {
+        const deadletterQueue = `${queue}_deadletter`;
+
+        this.channel?.sendToQueue(deadletterQueue, msg.content, {
+          persistent: true,
+        });
+
+        logger.debug('[RabbitMQ] Max retries exceeded, sent to deadletter');
+      }
+
+      this.channel?.ack(msg);
+    } catch (error) {
+      logger.debug('Failed to handle message failure:');
+      this.channel?.nack(msg);
+    }
+  }
+
+  private async handleShareInvoiceViaEmail(data: any) {
+    // await billingService.processShareViaEmail(data.billingId, data.employeeIds, data.companyId);
+    // I want to send a mail here and see how it works
+  }
+
+  private setupGracefulShutdown() {
+    const shutdown = async () => {
+      logger.debug('Gracefully shutting down RabbitMQ connection...');
+      await this.close();
+      process.exit(0);
+    };
+
+    process.on('SIGINT', shutdown);
+    process.on('SIGTERM', shutdown);
+  }
+
+  public async close() {
+    if (this.channel) {
+      await this.channel.close();
+      this.channel = null;
+    }
+
+    if (this.connection) {
+      await this.connection.close();
+      this.connection = null;
+    }
+  }
+}
+
+export default RabbitmqClient.getInstance();

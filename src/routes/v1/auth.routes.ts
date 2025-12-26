@@ -17,6 +17,7 @@ class AuthRoutes {
     this.router.post('/register', authValidation.validateRegister, this.controller.register);
     this.router.post('/login', authValidation.validateLogin, this.controller.login);
     this.router.post('/refresh', authValidation.validateRefresh, this.controller.refresh);
+    this.router.post('/send-reset-password-email', this.controller.forgotPassword);
   }
 }
 

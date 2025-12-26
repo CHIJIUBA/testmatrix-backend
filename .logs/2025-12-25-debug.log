@@ -1,0 +1,118 @@
+{"timestamp":"2025-12-25T18:16:17.119Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T18:16:17.187Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T18:16:19.045Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T18:16:19.481Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T18:18:10.037Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-25T18:20:38.455Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T18:20:38.488Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T18:20:38.499Z","level":"debug","message":"[RabbitMQ] Failed to connect: AggregateError, retrying in 1s..."}
+{"timestamp":"2025-12-25T18:20:39.505Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T18:20:39.509Z","level":"debug","message":"[RabbitMQ] Failed to connect: AggregateError, retrying in 2s..."}
+{"timestamp":"2025-12-25T18:20:41.528Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T18:20:41.540Z","level":"debug","message":"[RabbitMQ] Failed to connect: AggregateError, retrying in 4s..."}
+{"timestamp":"2025-12-25T18:20:45.545Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T18:20:45.550Z","level":"debug","message":"[RabbitMQ] Failed to connect: AggregateError, retrying in 8s..."}
+{"timestamp":"2025-12-25T18:22:21.327Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T18:22:21.389Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T18:22:23.061Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T18:22:23.491Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T19:12:11.529Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T19:12:11.558Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T19:12:11.578Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: getaddrinfo ENOTFOUND ostrich.lmq.cloudamqp.com, retrying in 1s..."}
+{"timestamp":"2025-12-25T19:12:12.583Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T19:12:12.586Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: getaddrinfo ENOTFOUND ostrich.lmq.cloudamqp.com, retrying in 2s..."}
+{"timestamp":"2025-12-25T19:12:14.601Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T19:12:14.604Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: getaddrinfo ENOTFOUND ostrich.lmq.cloudamqp.com, retrying in 4s..."}
+{"timestamp":"2025-12-25T19:12:18.607Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T19:12:18.615Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: getaddrinfo ENOTFOUND ostrich.lmq.cloudamqp.com, retrying in 8s..."}
+{"timestamp":"2025-12-25T20:19:14.869Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T20:19:14.936Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T20:19:16.586Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T20:19:17.043Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T20:47:25.979Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-25T21:16:21.651Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:16:21.718Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:16:23.972Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:16:24.587Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:17:10.675Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-25T21:38:43.185Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:38:43.240Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:38:45.151Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:38:45.663Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:40:09.583Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:40:09.716Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:40:11.841Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:40:12.255Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:41:28.473Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-25T21:41:28.476Z","level":"debug","message":"Mail From: Dylan Larson <noreply@dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-25T21:41:28.477Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-25T21:41:28.479Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-25T21:41:28.480Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-25T21:41:52.422Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:41:52.483Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:41:54.148Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:41:54.661Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:43:00.495Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:43:00.577Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:43:02.501Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:43:02.902Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:43:46.723Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:43:46.809Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:43:48.661Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:43:49.107Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:44:06.107Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:44:06.163Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:44:07.819Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:44:08.221Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:44:17.628Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-25T21:44:17.630Z","level":"debug","message":"Mail From: Dylan Larson <noreply@dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-25T21:44:17.633Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-25T21:44:17.635Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-25T21:44:17.638Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-25T21:44:19.518Z","level":"debug","message":"Error in sending mail: Error: Mail command failed: 501 Error: Bad sender address syntax"}
+{"timestamp":"2025-12-25T21:45:40.528Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:45:40.592Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:45:42.471Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:45:43.001Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:45:59.405Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:45:59.445Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:46:01.228Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:46:01.776Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:46:35.474Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-25T21:46:35.477Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-25T21:46:35.481Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-25T21:46:35.487Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-25T21:46:35.490Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-25T21:46:38.556Z","level":"debug","message":"Email <a96b5b4d-95be-34c5-e18f-6fa121f24955@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU2wvk.zpT4HiFP5AAAAAlXqW1-MkvhqqD3Xl62nvvM]"}
+{"timestamp":"2025-12-25T21:48:54.294Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:48:54.339Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:48:56.395Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:48:56.978Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:49:03.537Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:49:03.652Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:49:05.548Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:49:06.010Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:49:08.457Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-25T21:49:08.460Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-25T21:49:08.462Z","level":"debug","message":"Mail To: chijiuba.victory@snapnetsolutions.com"}
+{"timestamp":"2025-12-25T21:49:08.464Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-25T21:49:08.473Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-25T21:49:11.434Z","level":"debug","message":"Email <a69b54b9-7192-ec46-6542-e19998e3946d@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU2xV0.zpT4HiFQyAAAAA.xqIRkJ48madf4qAv6gguw]"}
+{"timestamp":"2025-12-25T21:53:04.946Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:53:05.044Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:53:06.814Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:53:07.280Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:53:14.624Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:53:14.679Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:53:16.123Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:53:16.583Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T21:59:42.866Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-25T21:59:42.918Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-25T21:59:44.730Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-25T21:59:45.241Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-25T22:09:13.322Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-25T22:09:13.324Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-25T22:09:13.326Z","level":"debug","message":"Mail To: chijiuba.victory@snapnetsolutions.com"}
+{"timestamp":"2025-12-25T22:09:13.327Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-25T22:09:13.329Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-25T22:09:16.945Z","level":"debug","message":"Email <976cb880-175e-651d-b0d9-0d68b4ed7ded@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU22DKPtGIlB.PHsAAAABJopeszOCPpzA4ga9cv0iV4]"}

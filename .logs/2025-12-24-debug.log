@@ -1,0 +1,2 @@
+{"timestamp":"2025-12-24T20:13:10.710Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-24T20:54:02.867Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}

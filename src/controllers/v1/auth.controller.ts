@@ -3,6 +3,7 @@ import { Request, Response } from 'express';
 import BaseController from '../base.controller';
 import AuthService from '../../services/auth.service';
 import serverConfig from '../../config/server.config';
+import mailService from '../../services/mail.service';
 
 class AuthController extends BaseController {
   private authService: AuthService;
@@ -61,6 +62,24 @@ class AuthController extends BaseController {
 
     this.sendSuccess(res, tokens, 'Token refreshed');
   });
+
+  async forgotPassword(req: Request, res: Response) {
+    const resetToken = '23456789abcdef'; // In real implementation, generate a secure token
+
+    // Send password reset email
+    await mailService.sendMail({
+      to: 'chijiuba.victory@snapnetsolutions.com',
+      subject: 'Password Reset Request',
+      templateName: 'passwordReset',
+      replacements: {
+        resetLink: `https://testmatrix.com/reset-password?token=${resetToken}`,
+        userName: 'Chijiuba Onyedikachukwu',
+        expiryTime: '1 hour',
+      },
+    });
+
+    res.json({ message: 'Reset email sent' });
+  }
 }
 
 export default AuthController;
