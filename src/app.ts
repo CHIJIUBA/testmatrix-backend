@@ -6,6 +6,7 @@ import morgan from 'morgan';
 import cookieParser from 'cookie-parser';
 import compression from 'compression';
 import rabbitmqClient from './client/rabbitmq.client';
+import rabbitmqClientConsumer from './client/consumer.client';
 import cronjobService from './services/cronjob.service';
 import { errorHandler } from './middleware/error-handler';
 import { serverConfig } from './config';
@@ -79,6 +80,7 @@ class Server {
       await this.initialize();
       //initialize rabbitmq client
       await rabbitmqClient.init();
+      await rabbitmqClientConsumer.init();
       this.server = this.app.listen(this.port, () => {
         logger.info(`TestMatrix API listening on port ${this.port}`);
       });

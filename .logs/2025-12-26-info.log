@@ -43,3 +43,7 @@
 {"timestamp":"2025-12-26T11:10:56.265Z","level":"info","message":"Database models initialized"}
 {"timestamp":"2025-12-26T11:10:56.266Z","level":"info","message":"Database connected successfully"}
 {"timestamp":"2025-12-26T11:10:58.663Z","level":"info","message":"TestMatrix API listening on port 3022"}
+{"timestamp":"2025-12-26T18:18:24.171Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-26T18:18:24.632Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-26T18:18:24.685Z","level":"info","message":"Database models initialized"}
+{"timestamp":"2025-12-26T18:18:24.705Z","level":"info","message":"Database connected successfully"}

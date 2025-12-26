@@ -1,13 +1,13 @@
 import amqp from 'amqplib';
 import mailService from '../services/mail.service';
 import logger from '../logger';
-import alertService from '../services/alert.service';
-import smsService from '../services/sms.service';
-import { SmsProvider } from '../interfaces/sms.interface';
+// import alertService from '../services/alert.service';
+// import smsService from '../services/sms.service';
+// import { SmsProvider } from '../interfaces/sms.interface';
 import { QueueType } from '../interfaces/consumer.interfaces';
 
-class RabbitmqClient {
-  private static instance: RabbitmqClient;
+class RabbitmqClientConsumer {
+  private static instance: RabbitmqClientConsumer;
 
   private connection: amqp.ChannelModel | null = null;
 
@@ -27,11 +27,11 @@ class RabbitmqClient {
     [QueueType.MESSAGES]: this.handleNotificationMessages,
   };
 
-  public static getInstance(): RabbitmqClient {
-    if (!RabbitmqClient.instance) {
-      RabbitmqClient.instance = new RabbitmqClient();
+  public static getInstance(): RabbitmqClientConsumer {
+    if (!RabbitmqClientConsumer.instance) {
+      RabbitmqClientConsumer.instance = new RabbitmqClientConsumer();
     }
-    return RabbitmqClient.instance;
+    return RabbitmqClientConsumer.instance;
   }
 
   public async init() {
@@ -171,12 +171,12 @@ class RabbitmqClient {
       //   case 'server-alert':
       //     await mailService.sendAlert(restData);
       //     break;
-      case 'push-notification':
-        await alertService.send(restData);
-        break;
-      case 'sms':
-        await smsService.sendSms(restData, SmsProvider.Termii);
-        break;
+      // case 'push-notification':
+      //   await alertService.send(restData);
+      //   break;
+      // case 'sms':
+      //   await smsService.sendSms(restData, SmsProvider.Termii);
+      //   break;
       default:
         break;
     }
@@ -225,4 +225,4 @@ class RabbitmqClient {
   }
 }
 
-export default RabbitmqClient.getInstance();
+export default RabbitmqClientConsumer.getInstance();

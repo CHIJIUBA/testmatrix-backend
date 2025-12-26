@@ -88,3 +88,18 @@
 {"timestamp":"2025-12-26T11:11:02.820Z","level":"debug","message":"Email <8f9d4d73-7dda-f148-13c0-66482fd0b9e8@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5tR6PtGIlB.UIOAAAAC5VlU7dg5PKOugjpFRwubJo]"}
 {"timestamp":"2025-12-26T11:11:02.822Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
 {"timestamp":"2025-12-26T11:11:17.087Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T18:18:24.600Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T18:18:24.721Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:18:52.976Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: read ECONNRESET, retrying in 1s..."}
+{"timestamp":"2025-12-26T18:18:53.983Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:19:00.046Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T18:19:00.048Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T18:19:00.049Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T18:19:00.049Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T18:19:00.050Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T18:19:00.051Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T18:19:18.574Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: read ECONNRESET, retrying in 2s..."}
+{"timestamp":"2025-12-26T18:19:20.589Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:19:30.753Z","level":"debug","message":"Error in sending mail: Error: Greeting never received"}
+{"timestamp":"2025-12-26T18:19:47.705Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: read ECONNRESET, retrying in 4s..."}
+{"timestamp":"2025-12-26T18:19:51.707Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
