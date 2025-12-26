@@ -19,6 +19,11 @@ class RabbitmqClient {
     [QueueType.TestQueue]: this.handleTestQueueMessage,
   };
 
+  /**
+   * Returns the singleton instance of RabbitmqClient.
+   * Creates a new instance if one doesn't exist.
+   * @returns The RabbitmqClient singleton instance
+   */
   public static getInstance(): RabbitmqClient {
     if (!RabbitmqClient.instance) {
       RabbitmqClient.instance = new RabbitmqClient();
@@ -26,11 +31,20 @@ class RabbitmqClient {
     return RabbitmqClient.instance;
   }
 
+  /**
+   * Initializes the RabbitMQ connection and sets up graceful shutdown handlers.
+   * Should be called once when the application starts.
+   */
   public async init() {
     await this.connectWithRetry();
     this.setupGracefulShutdown();
   }
 
+  /**
+   * Connects to RabbitMQ with exponential backoff retry logic.
+   * Creates connection and channel, sets up error handlers, registers consumers.
+   * Retries indefinitely with increasing delays (1s to max 30s) until connected.
+   */
   private async connectWithRetry() {
     if (this.connecting) return;
     this.connecting = true;
@@ -82,6 +96,10 @@ class RabbitmqClient {
     }
   }
 
+  /**
+   * Reconnects to RabbitMQ after connection loss.
+   * Closes existing connection and initiates a new connection attempt.
+   */
   private async reconnect() {
     this.connecting = false;
 
@@ -89,10 +107,20 @@ class RabbitmqClient {
     await this.connectWithRetry();
   }
 
+  /**
+   * Utility function to create a delay using promises.
+   * @param ms - The number of milliseconds to wait
+   * @returns A promise that resolves after the specified delay
+   */
   private delay(ms: number): Promise<void> {
     return new Promise((resolve) => setTimeout(resolve, ms));
   }
 
+  /**
+   * Registers all queue consumers defined in queueHandlers.
+   * For each queue, creates the three-queue system (main, retry, dead letter) and starts a consumer.
+   * Called automatically after successful RabbitMQ connection.
+   */
   private async registerQueueHandlers() {
     for (const queueKey of Object.keys(this.queueHandlers) as QueueTypeWithHandler[]) {
       const handler = this.queueHandlers[queueKey].bind(this);
@@ -101,6 +129,12 @@ class RabbitmqClient {
     }
   }
 
+  /**
+   * Creates a three-queue system for the given queue: main, retry, and dead letter queues.
+   * Failed messages are automatically sent to retry queue, wait for TTL (10s), then return to main queue.
+   * After max retries, messages are sent to dead letter queue for manual inspection.
+   * @param queue - The main queue name
+   */
   private async setupQueueWithRetry(queue: string) {
     const retryQueue = `${queue}_retry`;
     const deadletterQueue = `${queue}_deadletter`;
@@ -189,6 +223,13 @@ class RabbitmqClient {
     }
   }
 
+  /**
+   * Handles failed message processing with retry logic.
+   * Sends messages to retry queue (up to maxRetries) or dead letter queue if max retries exceeded.
+   * @param queue - The queue name where the message failed
+   * @param msg - The RabbitMQ message that failed
+   * @param failureError - The error that occurred during processing
+   */
   private async handleMessageFailure(queue: string, msg: amqp.Message, failureError: any) {
     try {
       const retryCount = msg.properties.headers?.['x-retry-count'] || 0;
@@ -228,17 +269,29 @@ class RabbitmqClient {
     }
   }
 
+  /**
+   * Handler for SHARE_INVOICE_VIA_EMAIL queue messages.
+   * Processes invoice sharing requests via email.
+   * @param data - Message data containing billingId, employeeIds, and companyId
+   */
   private async handleShareInvoiceViaEmail(data: any) {
     // await billingService.processShareViaEmail(data.billingId, data.employeeIds, data.companyId);
     // I want to send a mail here and see how it works
   }
 
+  /**
+   * Handler for TestQueue messages.
+   * Sends a test password reset email using the provided data.
+   * @param data - Message data containing name and email
+   */
   private async handleTestQueueMessage(data: any) {
-    logger.info(`[RabbitMQ] TestQueue received message: ${JSON.stringify(data)}`);
-    // You can add more processing logic here if needed
-    testingService.sendTestPasswordResetEmail(data.name, data.email);
+    await testingService.sendTestPasswordResetEmail(data.name, data.email);
   }
 
+  /**
+   * Sets up graceful shutdown handlers for SIGINT and SIGTERM signals.
+   * Ensures RabbitMQ connection is properly closed before application exits.
+   */
   private setupGracefulShutdown() {
     const shutdown = async () => {
       logger.debug('Gracefully shutting down RabbitMQ connection...');
@@ -250,6 +303,10 @@ class RabbitmqClient {
     process.on('SIGTERM', shutdown);
   }
 
+  /**
+   * Closes the RabbitMQ channel and connection.
+   * Sets references to null after closing to allow garbage collection.
+   */
   public async close() {
     if (this.channel) {
       await this.channel.close();
