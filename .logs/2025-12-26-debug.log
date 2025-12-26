@@ -1,0 +1,18 @@
+{"timestamp":"2025-12-26T06:42:10.296Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T06:42:10.347Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T06:42:11.835Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T06:42:12.211Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T06:42:19.704Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T06:42:19.705Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T06:42:19.706Z","level":"debug","message":"Mail To: chijiuba.victory@snapnetsolutions.com"}
+{"timestamp":"2025-12-26T06:42:19.707Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T06:42:19.708Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-26T06:42:22.031Z","level":"debug","message":"Email <bf573f3a-e636-d8ce-de9c-489bce96375c@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU4uTqPtGIlB.SWoAAAABcFwzJ4-motG.PrrYLcVmPc]"}
+{"timestamp":"2025-12-26T06:43:20.183Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T06:43:20.240Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T06:43:21.718Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T06:43:22.096Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T06:43:34.314Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T06:43:34.362Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T06:43:35.714Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T06:43:36.100Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}

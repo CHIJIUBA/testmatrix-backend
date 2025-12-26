@@ -4,21 +4,13 @@ import { QueueType, QueueTypeWithHandler } from '../interfaces/raabitmq.interfac
 
 class RabbitmqClient {
   private static instance: RabbitmqClient;
-
   private connection: amqp.ChannelModel | null = null;
-
   private channel: amqp.Channel | null = null;
-
   private readonly connectionRetryInterval = 1000;
-
   private readonly maxConnectionRetryInterval = 30000;
-
   private readonly prefetchCount = 5;
-
   private readonly messageRetryDelay = 10000;
-
   private connecting = false;
-
   private maxRetries = 5;
 
   private queueHandlers: Record<QueueTypeWithHandler, (data: any) => Promise<void>> = {
@@ -40,7 +32,6 @@ class RabbitmqClient {
   private async connectWithRetry() {
     if (this.connecting) return;
     this.connecting = true;
-
     let backoff = this.connectionRetryInterval;
 
     while (!this.connection) {
