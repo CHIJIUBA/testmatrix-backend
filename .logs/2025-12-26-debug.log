@@ -1,0 +1,271 @@
+{"timestamp":"2025-12-26T06:42:10.296Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T06:42:10.347Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T06:42:11.835Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T06:42:12.211Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T06:42:19.704Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T06:42:19.705Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T06:42:19.706Z","level":"debug","message":"Mail To: chijiuba.victory@snapnetsolutions.com"}
+{"timestamp":"2025-12-26T06:42:19.707Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T06:42:19.708Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-26T06:42:22.031Z","level":"debug","message":"Email <bf573f3a-e636-d8ce-de9c-489bce96375c@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU4uTqPtGIlB.SWoAAAABcFwzJ4-motG.PrrYLcVmPc]"}
+{"timestamp":"2025-12-26T06:43:20.183Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T06:43:20.240Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T06:43:21.718Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T06:43:22.096Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T06:43:34.314Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T06:43:34.362Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T06:43:35.714Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T06:43:36.100Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T06:44:04.770Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T06:44:04.772Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T06:44:04.772Z","level":"debug","message":"Mail To: emmanuel.udoka@snapnetsolutions.com"}
+{"timestamp":"2025-12-26T06:44:04.773Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T06:44:04.774Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-26T06:44:07.034Z","level":"debug","message":"Email <5cd8f016-280d-2097-61c8-d8031f0c3da0@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU4ut0.zpT4HiIpPAAAABmhWvSNOt-CDyvvfXKtI41o]"}
+{"timestamp":"2025-12-26T07:35:42.450Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T07:35:42.480Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T07:35:43.981Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T07:35:44.377Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T07:36:01.182Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T07:36:01.229Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T07:36:02.555Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T07:36:02.958Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T07:36:16.876Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T07:36:16.913Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T07:36:18.468Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T07:36:18.868Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T07:36:23.761Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T07:36:23.763Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T07:36:23.764Z","level":"debug","message":"Mail To: chijiuba.ebenezer@snapnetsolutions.com"}
+{"timestamp":"2025-12-26T07:36:23.765Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T07:36:23.766Z","level":"debug","message":"Mail Subject: Password Reset Request"}
+{"timestamp":"2025-12-26T07:36:27.067Z","level":"debug","message":"Email <56c450d3-532f-d5d8-c70c-ae43248a3859@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU46-4GyTc4D-V48AAAAB6-w-SV.WQZGPp.2Uf08Dkg]"}
+{"timestamp":"2025-12-26T11:02:44.448Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T11:02:44.551Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T11:02:46.601Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T11:02:47.064Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T11:03:00.063Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:03:00.072Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:03:00.082Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:03:00.087Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:03:00.092Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:03:00.095Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:03:03.399Z","level":"debug","message":"Email <4157b0b9-beaf-959d-195a-3a15651728c2@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5raIGyTc4D-XLaAAAACJnp7evPWYbxUKQ-vkJXlbs]"}
+{"timestamp":"2025-12-26T11:03:03.404Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:04:00.049Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:04:00.055Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:04:00.069Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:04:00.090Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:04:00.111Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:04:00.117Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:04:01.006Z","level":"debug","message":"Email <a4069c6b-177c-7570-1bdd-2da3ebc77464@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5roYGyTc4D-XLsAAAACXGNBGIVtOMlBe1BSoi7E-M]"}
+{"timestamp":"2025-12-26T11:04:01.009Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:05:00.085Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:05:00.101Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:05:00.149Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:05:00.156Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:05:00.160Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:05:00.163Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:05:01.183Z","level":"debug","message":"Email <b8b0006c-6720-01f0-0e67-2e9f8b9e2e66@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5r3oGyTc4D-XMKAAAACsv54D8jsAKY2PCRfWHCc04]"}
+{"timestamp":"2025-12-26T11:05:01.274Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:06:00.042Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:06:00.052Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:06:00.054Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:06:00.057Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:06:00.060Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:06:00.063Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:06:00.430Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T11:10:56.228Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T11:10:56.271Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T11:10:58.192Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T11:10:58.651Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T11:11:00.044Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T11:11:00.048Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T11:11:00.051Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T11:11:00.054Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T11:11:00.058Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T11:11:00.060Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T11:11:02.820Z","level":"debug","message":"Email <8f9d4d73-7dda-f148-13c0-66482fd0b9e8@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU5tR6PtGIlB.UIOAAAAC5VlU7dg5PKOugjpFRwubJo]"}
+{"timestamp":"2025-12-26T11:11:02.822Z","level":"debug","message":"Completed 'Password Reset Email Test' cron job - Email sent successfully!"}
+{"timestamp":"2025-12-26T11:11:17.087Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T18:18:24.600Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T18:18:24.721Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:18:52.976Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: read ECONNRESET, retrying in 1s..."}
+{"timestamp":"2025-12-26T18:18:53.983Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:19:00.046Z","level":"debug","message":"Starting 'Password Reset Email Test' cron job..."}
+{"timestamp":"2025-12-26T18:19:00.048Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T18:19:00.049Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T18:19:00.049Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T18:19:00.050Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T18:19:00.051Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T18:19:18.574Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: read ECONNRESET, retrying in 2s..."}
+{"timestamp":"2025-12-26T18:19:20.589Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:19:30.753Z","level":"debug","message":"Error in sending mail: Error: Greeting never received"}
+{"timestamp":"2025-12-26T18:19:47.705Z","level":"debug","message":"[RabbitMQ] Failed to connect: Error: read ECONNRESET, retrying in 4s..."}
+{"timestamp":"2025-12-26T18:19:51.707Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:31:07.494Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T18:31:07.569Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:31:10.117Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T18:31:10.782Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T18:31:10.786Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T18:31:13.008Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T18:31:13.491Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:10:21.220Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:10:21.249Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:10:23.476Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:10:24.260Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:10:24.264Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:10:26.190Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:10:26.669Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:16:33.721Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:16:33.829Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:16:39.199Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:16:39.859Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:16:39.864Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:16:41.642Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:16:42.052Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:17:04.769Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:17:04.808Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:17:06.658Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:17:07.375Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:17:07.377Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:17:09.307Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:17:09.790Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:17:30.356Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:17:30.390Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:17:32.554Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:17:33.017Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:17:33.774Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T19:17:33.777Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:17:35.613Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:17:36.042Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:18:14.309Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:18:14.360Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:18:16.358Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:18:17.024Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:18:17.767Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T19:18:17.771Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:18:19.408Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:18:19.752Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:19:00.037Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T19:19:00.283Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T19:19:00.285Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T19:19:00.521Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T19:19:00.525Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T19:19:00.039Z"}}
+{"timestamp":"2025-12-26T19:19:00.531Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T19:19:23.551Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T19:19:42.007Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:19:42.040Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:19:47.109Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:19:47.591Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:19:48.458Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T19:19:48.461Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:19:50.250Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:19:50.820Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:42:40.994Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T19:42:41.043Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:42:42.679Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:42:43.063Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T19:42:43.561Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T19:42:43.563Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T19:42:44.777Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T19:42:45.041Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T19:43:00.054Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T19:43:00.261Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T19:43:00.264Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T19:43:00.480Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T19:43:00.482Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T19:43:00.055Z"}}
+{"timestamp":"2025-12-26T19:43:00.484Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T19:44:00.026Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T19:44:00.275Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T19:44:00.279Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T19:44:00.433Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T19:44:00.435Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T19:44:00.029Z"}}
+{"timestamp":"2025-12-26T19:44:00.449Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T19:44:06.513Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T20:04:43.618Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T20:04:43.672Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T20:04:45.900Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T20:04:46.466Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T20:04:47.378Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T20:04:47.380Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T20:04:49.068Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T20:04:49.512Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T20:05:00.067Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:05:00.345Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:05:00.351Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:05:00.638Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:05:00.640Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T20:05:00.068Z"}}
+{"timestamp":"2025-12-26T20:05:00.643Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:06:00.061Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:06:00.252Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:06:00.266Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:06:00.676Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:06:00.680Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T20:06:00.062Z"}}
+{"timestamp":"2025-12-26T20:06:00.728Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:07:00.060Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:07:00.222Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:07:00.346Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:07:00.586Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:07:00.624Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T20:07:00.062Z"}}
+{"timestamp":"2025-12-26T20:07:00.686Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:08:00.038Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:08:00.296Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:08:00.297Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:08:00.508Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:08:00.510Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T20:08:00.040Z"}}
+{"timestamp":"2025-12-26T20:08:00.514Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:09:00.040Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:09:00.412Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:09:00.413Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:09:00.587Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:09:00.588Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T20:09:00.041Z"}}
+{"timestamp":"2025-12-26T20:09:00.590Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:10:00.033Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:10:00.209Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:10:00.210Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:10:00.410Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:10:00.414Z","level":"debug","message":"Received message in TestQueue:","details":{"message":"This is a test message from cron job","timestamp":"2025-12-26T20:10:00.034Z"}}
+{"timestamp":"2025-12-26T20:10:00.446Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:10:12.891Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T20:12:11.248Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T20:12:11.281Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T20:12:13.279Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T20:12:13.873Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T20:12:14.764Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T20:12:14.766Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T20:12:16.449Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T20:12:16.889Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T20:13:00.024Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:13:00.275Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:13:00.278Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:13:00.416Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:13:00.419Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:14:00.045Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:14:00.358Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:14:00.360Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:14:00.511Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:14:00.516Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:14:03.595Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}
+{"timestamp":"2025-12-26T20:35:33.043Z","level":"debug","message":"[QUERY] Executed (default): SELECT 1+1 AS result"}
+{"timestamp":"2025-12-26T20:35:33.079Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T20:35:35.378Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T20:35:36.251Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: share-invoice-via-email"}
+{"timestamp":"2025-12-26T20:35:37.109Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: test_queue"}
+{"timestamp":"2025-12-26T20:35:37.111Z","level":"debug","message":"[RabbitMQ] Attempting connection..."}
+{"timestamp":"2025-12-26T20:35:39.470Z","level":"debug","message":"Connected to RabbitMQ (prefetch: 5)"}
+{"timestamp":"2025-12-26T20:35:39.873Z","level":"debug","message":"[RabbitMQ] Starting consumer for queue: messages"}
+{"timestamp":"2025-12-26T20:36:00.058Z","level":"debug","message":"Starting 'RabbitMQ Publisher Test' cron job..."}
+{"timestamp":"2025-12-26T20:36:00.213Z","level":"debug","message":"[RabbitMQ] Job published to queue: test_queue"}
+{"timestamp":"2025-12-26T20:36:00.215Z","level":"debug","message":"Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!"}
+{"timestamp":"2025-12-26T20:36:00.464Z","level":"debug","message":"[RabbitMQ] Processing message from queue: test_queue"}
+{"timestamp":"2025-12-26T20:36:00.467Z","level":"debug","message":"Starting 'Password Reset Email Test'..."}
+{"timestamp":"2025-12-26T20:36:00.468Z","level":"debug","message":"Mail Email Sender: Dylan Larson"}
+{"timestamp":"2025-12-26T20:36:00.469Z","level":"debug","message":"Mail From: Dylan Larson <dylan.larson@ethereal.email>"}
+{"timestamp":"2025-12-26T20:36:00.471Z","level":"debug","message":"Mail To: chijiubaonyedikachukwu@gmail.com"}
+{"timestamp":"2025-12-26T20:36:00.473Z","level":"debug","message":"Mail Template: passwordReset"}
+{"timestamp":"2025-12-26T20:36:00.474Z","level":"debug","message":"Mail Subject: Password Reset Request - TestMatrix"}
+{"timestamp":"2025-12-26T20:36:00.499Z","level":"debug","message":"[RabbitMQ] Acked message from test_queue"}
+{"timestamp":"2025-12-26T20:36:03.447Z","level":"debug","message":"Email <a488be2f-756b-8283-e33f-a25cdb8cde12@ethereal.email> sent: 250 Accepted [STATUS=new MSGID=aU2mzxTQlCuiQj-waU7xs6PtGIlB.XgyAAAADLPdTpczEkl0TNxDEWlb9fM]"}
+{"timestamp":"2025-12-26T20:36:03.449Z","level":"debug","message":"Completed 'Password Reset Email Test' - Email sent successfully!"}
+{"timestamp":"2025-12-26T20:36:17.035Z","level":"debug","message":"Gracefully shutting down RabbitMQ connection..."}

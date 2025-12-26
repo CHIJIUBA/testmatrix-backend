@@ -1,0 +1,5 @@
+{"timestamp":"2025-12-17T07:30:18.378Z","level":"info","message":"Initializing TestMatrix API Server..."}
+{"timestamp":"2025-12-17T07:30:18.994Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-17T07:30:19.080Z","level":"info","message":"Database models initialized"}
+{"timestamp":"2025-12-17T07:30:19.082Z","level":"info","message":"Database connected successfully"}
+{"timestamp":"2025-12-17T07:30:19.091Z","level":"info","message":"TestMatrix API listening on port 3022"}
