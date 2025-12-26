@@ -1,5 +1,6 @@
 import amqp from 'amqplib';
 import logger from '../logger';
+import testingService from '../services/testing.service';
 import { QueueType, QueueTypeWithHandler } from '../interfaces/rabitmq.interfaces';
 
 class RabbitmqClient {
@@ -220,6 +221,8 @@ class RabbitmqClient {
 
   private async handleTestQueueMessage(data: any) {
     logger.info(`[RabbitMQ] TestQueue received message: ${JSON.stringify(data)}`);
+    // You can add more processing logic here if needed
+    testingService.sendTestPasswordResetEmail(data.name, data.email);
   }
 
   private setupGracefulShutdown() {

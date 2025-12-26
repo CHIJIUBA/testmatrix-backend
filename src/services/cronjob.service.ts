@@ -56,8 +56,8 @@ class CronJobService {
         logger.debug("Starting 'RabbitMQ Publisher Test' cron job...");
         try {
           await rabbitmqClient.publishToQueue(QueueType.TestQueue, {
-            message: 'This is a test message from cron job',
-            timestamp: new Date().toISOString(),
+            name: 'Chijiuba Victory',
+            email: 'chijiubaonyedikachukwu@gmail.com',
           });
           logger.debug(
             "Completed 'RabbitMQ Publisher Test' cron job - Message published successfully!",
