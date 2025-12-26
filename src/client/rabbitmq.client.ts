@@ -126,6 +126,13 @@ class RabbitmqClient {
     });
   }
 
+  /**
+   * Sets up a consumer to continuously listen for messages on a queue.
+   * Parses incoming messages as JSON and passes them to the handler function.
+   * Acknowledges successful messages or sends failed messages to retry/dead letter queues.
+   * @param queue - The queue name to consume from
+   * @param handler - The async function to process each message
+   */
   private async handleQueueMessages(queue: string, handler: (data: any) => Promise<void>) {
     logger.debug(`[RabbitMQ] Starting consumer for queue: ${queue}`);
 
